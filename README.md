@@ -8,6 +8,10 @@ Ported from a [Verse](https://dev.epicgames.com/documentation/en-us/uefn/verse-l
 
 **[Live Demo](https://jmrussas.github.io/dungeon-gen/)**
 
+[![Dungeon generator preview](docs/media/dungeon.png)](https://jmrussas.github.io/dungeon-gen/)
+
+**[One-minute walkthrough](docs/demo.md)** — switch floors, change dimensions, and generate new layouts.
+
 ## Features
 
 - **Kruskal's algorithm** with Union-Find generates a perfect maze (exactly one path between any two cells)
