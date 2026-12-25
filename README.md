@@ -8,6 +8,8 @@ Ported from a [Verse](https://dev.epicgames.com/documentation/en-us/uefn/verse-l
 
 **[Live Demo](https://jmrussas.github.io/dungeon-gen/)**
 
+**Status:** complete. The generator does what it set out to do. Every push to `main` runs the test suite and redeploys the demo through GitHub Pages; no further features are planned.
+
 [![Dungeon generator preview](docs/media/dungeon.png)](https://jmrussas.github.io/dungeon-gen/)
 
 **[One-minute walkthrough](docs/demo.md)** — switch floors, change dimensions, and generate new layouts.
